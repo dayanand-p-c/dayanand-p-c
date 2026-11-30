@@ -1,0 +1,42 @@
+{
+  "name": "Dayanand P C",
+  "caption": "One more why before the recommendation.",
+  "descriptor": "SUPPLY CHAIN · OPERATIONS ANALYTICS",
+  "photo_path": "assets/source/header-photo.jpg",
+  "desktop_output": "assets/banner.jpg",
+  "mobile_output": "assets/banner-mobile.jpg",
+  "desktop_size": [1600, 533],
+  "mobile_size": [800, 600],
+  "max_file_bytes": 409600,
+  "blur_boxes": [
+    [1160, 400, 1210, 470]
+  ],
+  "blur_radius": 20,
+  "mobile_crop": {
+    "x_center_ratio": 0.72,
+    "y_center_ratio": 0.44,
+    "zoom": 1.15
+  },
+  "fonts": {
+    "display_serif": {
+      "path": "assets/fonts/CormorantGaramond.ttf",
+      "axes": [600]
+    },
+    "caption_serif": {
+      "path": "assets/fonts/CormorantGaramond.ttf",
+      "axes": [500]
+    },
+    "label_sans": {
+      "path": "assets/fonts/IBMPlexSans.ttf",
+      "axes": [500, 100]
+    }
+  },
+  "palette": {
+    "charcoal": "#0E1013",
+    "panel": "#15181D",
+    "hairline": "#2A2F36",
+    "ivory": "#E8E3D9",
+    "muted_blue": "#5B7C99",
+    "muted_orange": "#C47A45"
+  }
+}
