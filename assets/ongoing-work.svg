@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="VANTA: Blueprint &amp; planning; 0 of 5 milestones completed; repository not published">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="VANTA: Blueprint &amp; planning; 0 of 5 milestones completed; 1 commits in 30 days, 0 open issues, latest commit 2026-12-17">
 <defs>
  <linearGradient id="shell" x2="100%" y2="100%"><stop stop-color="#132d50"/><stop offset=".55" stop-color="#0b172a"/><stop offset="1" stop-color="#080f20"/></linearGradient>
  <linearGradient id="rim"><stop stop-color="#80a3d2"/><stop offset=".48" stop-color="#3d597c"/><stop offset="1" stop-color="#ff781f"/></linearGradient>
@@ -23,6 +23,6 @@
  <path d="M26 151H1174" stroke="#436183" stroke-opacity=".7"/>
  <path d="M316 166V218M608 166V218M900 166V218" stroke="#3c5374" stroke-opacity=".6"/>
  <g font-size="13" letter-spacing="1" fill="#98b1d2"><text x="26" y="181">CURRENT PHASE</text><text x="336" y="181">COMMITS / 30D</text><text x="628" y="181">OPEN ISSUES</text><text x="920" y="181">LATEST COMMIT</text></g>
- <g font-size="20" font-weight="700" fill="#e9f2ff"><text x="26" y="210">Planning</text><text x="336" y="210">—</text><text x="628" y="210">—</text><text x="920" y="210">Not published</text></g>
+ <g font-size="20" font-weight="700" fill="#e9f2ff"><text x="26" y="210">Blueprint</text><text x="336" y="210">1</text><text x="628" y="210">0</text><text x="920" y="210">2026-12-17</text></g>
 </g>
 </svg>

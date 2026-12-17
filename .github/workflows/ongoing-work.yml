@@ -1,0 +1,46 @@
+name: Refresh ongoing work HUD
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'config/ongoing-work.json'
+      - 'scripts/update_ongoing_work.py'
+      - 'assets/ongoing-work.template.svg'
+      - '.github/workflows/ongoing-work.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ongoing-work-hud
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Refresh public repository metrics
+        run: python3 scripts/update_ongoing_work.py
+      - name: Validate generated SVG
+        run: python3 -c "import xml.etree.ElementTree as ET; ET.parse('assets/ongoing-work.svg')"
+      - name: Publish only changed metrics
+        run: |
+          git add -- README.md assets/ongoing-work.svg
+          if git diff --cached --quiet; then
+            echo "HUD unchanged; no commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh ongoing work repository metrics"
+          git push origin HEAD:main

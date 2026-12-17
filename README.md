@@ -34,7 +34,9 @@ V1 focuses on FMCG peer benchmarking, profitability decomposition and source-lev
 
 ![Active project milestone and repository activity HUD](assets/ongoing-work.svg)
 
-<sub>Milestones are manually verified; repository metrics pending publication.</sub>
+[Repository](https://github.com/dayanand-p-c/VantA) · [Development activity](https://github.com/dayanand-p-c/VantA/commits) · [Open issues](https://github.com/dayanand-p-c/VantA/issues)
+
+<sub>Milestones are manually verified. Commits are from the default branch over the last 30 days; open issues exclude pull requests. Counts are activity indicators, not measures of completion.</sub>
 <!-- ongoing-work:end -->
 
 <picture>
