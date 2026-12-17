@@ -6,6 +6,8 @@ No automatic commits; review the README diff before committing.
 """
 from datetime import datetime, timedelta, timezone
 import json
+from html import escape
+from string import Template
 import os
 from pathlib import Path
 import re
@@ -65,6 +67,49 @@ def metrics(repo):
     return count, issues["total_count"], last
 
 
+def render_hud(config, count=None, issues=None, last=None):
+    milestones = config["milestones"]
+    completed = config["completed_milestones"]
+    active = config["active_milestone"]
+    if len(milestones) != 5 or not 0 <= completed <= 5:
+        raise ValueError("HUD requires five milestones and a valid completed count")
+    if completed < 5 and active != completed:
+        raise ValueError("Active milestone must be the next unfinished milestone")
+    if any(len(label) > 20 for label in milestones) or len(config["name"]) > 32:
+        raise ValueError("HUD labels too long")
+    segments = []
+    for i, label in enumerate(milestones):
+        x = 26 + 232 * i
+        state = "done" if i < completed else "active" if i == active else "inactive"
+        color = {"done": "#9fc8ff", "active": "#ffb781", "inactive": "#8ca3c0"}[state]
+        border = "#ffbf8e" if state == "active" else "#405c7c"
+        weight = "700" if state == "active" else "400"
+        segments.append(
+            f'<g><rect x="{x}" y="89" width="220" height="17" rx="4" '
+            f'fill="url(#{state})" stroke="{border}" stroke-width="1"/>'
+            f'<text x="{x}" y="130" font-size="16" font-weight="{weight}" '
+            f'fill="{color}">{i+1:02d} / {escape(label)}</text></g>'
+        )
+    phase = milestones[active] if completed < 5 else "Complete"
+    if count is None:
+        phase = "Planning" if active == 0 else phase
+    values = {
+        "alt": escape(f"{config['name']}: {config['phase']}; {completed} of 5 milestones completed; "
+                      + ("repository not published" if count is None else
+                         f"{count} commits in 30 days, {issues} open issues, latest commit {last}"), quote=True),
+        "stage_counter": f"STAGE {active+1:02d} / 05" if completed < 5 else "MILESTONES COMPLETE",
+        "name": escape(config["name"]),
+        "completion": f"{completed} / 5 milestones completed",
+        "segments": "\n ".join(segments),
+        "phase": escape(phase),
+        "commits": str(count) if count is not None else "—",
+        "issues": str(issues) if issues is not None else "—",
+        "latest": escape(last or "Not published"),
+    }
+    template = Template((ROOT / "assets/ongoing-work.template.svg").read_text(encoding="utf-8"))
+    return template.substitute(values)
+
+
 def render(config):
     lines = [
         START,
@@ -76,31 +121,25 @@ def render(config):
         "",
         "  \n".join(config["intro"]),
         "",
+        "![Active project milestone and repository activity HUD](assets/ongoing-work.svg)",
+        "",
     ]
     repo = config.get("repository")
     if repo:
         count, issues, last = metrics(repo)
+        svg = render_hud(config, count, issues, last)
         lines += [
-            "| Current phase | Commits · 30 days¹ | Open issues² | Latest commit¹ |",
-            "|---|---:|---:|---|",
-            f"| {config['phase']} | {count} | {issues} | {last} |",
-            "",
             f"[Repository](https://github.com/{repo}) · "
             f"[Development activity](https://github.com/{repo}/commits) · "
             f"[Open issues](https://github.com/{repo}/issues)",
             "",
-            "<sub>¹ Default branch. ² Excludes pull requests. "
-            "Counts are activity indicators, not measures of completion.</sub>",
+            "<sub>Milestones are manually verified. Commits are from the default branch over the last 30 days; "
+            "open issues exclude pull requests. Counts are activity indicators, not measures of completion.</sub>",
         ]
     else:
-        lines += [
-            "| Current phase | V1 scope | Repository |",
-            "|---|---|---|",
-            f"| {config['phase']} | {config['scope']} | Not published yet |",
-            "",
-            "<sub>Repository activity will be displayed once a public repository is selected.</sub>",
-        ]
-    return "\n".join(lines + [END])
+        svg = render_hud(config)
+        lines += ["<sub>Milestones are manually verified; repository metrics pending publication.</sub>"]
+    return "\n".join(lines + [END]), svg
 
 
 def main():
@@ -109,7 +148,12 @@ def main():
     old = readme.read_text(encoding="utf-8")
     if old.count(START) != 1 or old.count(END) != 1 or old.index(START) >= old.index(END):
         raise ValueError("Missing or duplicate Ongoing Work markers")
-    new = old[:old.index(START)] + render(config) + old[old.index(END) + len(END):]
+    block, svg = render(config)
+    new = old[:old.index(START)] + block + old[old.index(END) + len(END):]
+    hud = ROOT / "assets/ongoing-work.svg"
+    if not hud.exists() or hud.read_text(encoding="utf-8") != svg:
+        hud.write_text(svg, encoding="utf-8")
+        print("Ongoing Work HUD refreshed.")
     if new != old:
         readme.write_text(new, encoding="utf-8")
         print("Ongoing Work refreshed. Review the diff before committing.")
