@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/banner-mobile.jpg">
-  <img src="assets/banner.jpg" alt="Dayanand P C — One more why beneath the obvious. Analytics · Operations · Supply Chain." width="100%">
+  <img src="assets/banner-framed.svg" alt="Dayanand P C — One more why beneath the obvious. Analytics · Operations · Supply Chain." width="100%">
 </picture>
 
 <p align="center">
@@ -166,3 +166,8 @@ B.E. Mechanical Engineering · 2024–2028 · CGPA: 9.11
 <p align="center">
   Dayanand P C &nbsp;&middot;&nbsp; <a href="https://linkedin.com/in/dayanand-p-c2508">LinkedIn</a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-mesh-dark.svg">
+  <img src="assets/footer-mesh-light.svg" alt="" width="100%">
+</picture>
