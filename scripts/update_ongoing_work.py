@@ -133,8 +133,7 @@ def render(config):
             f"[Development activity](https://github.com/{repo}/commits) · "
             f"[Open issues](https://github.com/{repo}/issues)",
             "",
-            "<sub>Milestones are manually verified. Commits are from the default branch over the last 30 days; "
-            "open issues exclude pull requests. Counts are activity indicators, not measures of completion.</sub>",
+            "<sub>Verified milestones · 30-day default-branch commits · Open issues exclude pull requests.</sub>",
         ]
     else:
         svg = render_hud(config)

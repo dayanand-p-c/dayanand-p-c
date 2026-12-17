@@ -13,7 +13,7 @@
   <a href="https://linkedin.com/in/dayanand-p-c2508">LinkedIn</a>
 </p>
 
-I study mechanical engineering, with a focus on supply chain and operations analytics. My work explores delivery performance, freight economics, inventory risk and the quality of the data behind operational decisions. I am working towards strategy consulting with an operations focus.
+Mechanical engineering undergraduate focused on supply chain, operations and competitive intelligence. I investigate the causes behind performance gaps—from missed delivery promises and freight costs to inventory risk and business strategy.
 
 **Working method:** Audit the data → Diagnose the mechanism → Decide what the evidence supports.
 
@@ -29,14 +29,14 @@ I study mechanical engineering, with a focus on supply chain and operations anal
 
 **In development** · FMCG · V1
 
-A corporate intelligence platform designed to investigate and compare business performance through evidence-backed strategic diagnostics.  
-V1 focuses on FMCG peer benchmarking, profitability decomposition and source-level financial traceability.
+A platform for evidence-backed competitive intelligence and corporate performance analysis.  
+V1: FMCG benchmarking, profitability diagnostics and source-level financial traceability.
 
 ![Active project milestone and repository activity HUD](assets/ongoing-work.svg)
 
 [Repository](https://github.com/dayanand-p-c/VantA) · [Development activity](https://github.com/dayanand-p-c/VantA/commits) · [Open issues](https://github.com/dayanand-p-c/VantA/issues)
 
-<sub>Milestones are manually verified. Commits are from the default branch over the last 30 days; open issues exclude pull requests. Counts are activity indicators, not measures of completion.</sub>
+<sub>Verified milestones · 30-day default-branch commits · Open issues exclude pull requests.</sub>
 <!-- ongoing-work:end -->
 
 <picture>
@@ -52,9 +52,7 @@ V1 focuses on FMCG peer benchmarking, profitability decomposition and source-lev
 
 <a href="https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/sla-overview-gradient.svg"><img src="assets/projects/sla-overview-motion-reveal.svg" alt="Scheduled and actual delivery days, First Class lateness and the Second Class margin estimate" width="100%"></picture></a>
 
-Why did the fastest shipping tier have the poorest on-time performance? The analysis of 180,519 DataCo order-line records points to a mismatch between the promised and observed delivery windows. First Class was 100% late among eligible records; the separate Second Class margin comparison produced an estimated $26,955 impact.
-
-The financial figure is an observational estimate, not an audited loss. The next step would be to validate the SLA assumptions against operational capacity.
+Analysed 180,519 order lines: First Class was 100% late among eligible records. A separate Second Class margin comparison estimated a $26,955 impact (observational, not an audited loss).
 
 [Case study](https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise/blob/main/case_study.md) &nbsp;·&nbsp; [Tableau dashboard](https://public.tableau.com/app/profile/dayanand.p.c/viz/Kaggle_DataCo_SCM_Dayanand_P_C/ScheduledvsActualFindingaSilentSLAFailureinSupplyChainData) &nbsp;·&nbsp; [Repository](https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise)
 
@@ -66,9 +64,7 @@ The financial figure is an observational estimate, not an audited loss. The next
 
 <a href="https://github.com/dayanand-p-c/Global-health-shipment-analysis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/freight-overview-gradient.svg"><img src="assets/projects/freight-overview-motion-reveal.svg" alt="10,324 records, RDC 2.53 dollars per kilogram versus Direct Drop 4.55, and source-field completeness" width="100%"></picture></a>
 
-A freight comparison reversed direction when I replaced the unweighted mean of individual cost-per-kg ratios with total cost divided by total weight. RDC fulfilment showed a blended cost of **$2.53/kg** versus **$4.55/kg** for Direct Drop; all 5,404 RDC records also carried a structured PO-date placeholder.
-
-The analysis preserves the reasons behind missing values, reconciles the cleaned data against the SQL audit and distinguishes a cost association from causal savings.
+Reconciled 10,324 shipment records against SQL audits. Weight-adjusted freight costs reversed the comparison: **$2.53/kg RDC** vs **$4.55/kg Direct Drop** (association, not causal savings). All 5,404 RDC records had a PO-date placeholder.
 
 [Analytical workflow and findings](https://github.com/dayanand-p-c/Global-health-shipment-analysis) &nbsp;·&nbsp; [Cost–visibility analysis](https://github.com/dayanand-p-c/Global-health-shipment-analysis/blob/main/Documentation/Phase3_findings.md)
 
@@ -80,9 +76,7 @@ The analysis preserves the reasons behind missing values, reconciles the cleaned
 
 <a href="https://github.com/dayanand-p-c/skeW_IIDS"><img src="assets/projects/risk-engine-motion-v2.svg" alt="Inventory decision model combining stock, expiry and demand variability risks" width="100%"></a>
 
-Can available stock meet demand before expiry, and can replenishment arrive before the safety buffer runs out? skeW combines batch-level expiry, demand variability and stock thresholds into a configurable risk index, supported by FEFO dispensing and prioritised alerts.
-
-The prototype uses Java 17, Spring Boot, MySQL, React and Docker. It is rule-based and uses synthetic data; real-world performance has not been established. Developed with Harish S S.
+Rule-based inventory risk scoring combining expiry, demand variability and stock thresholds, with FEFO and prioritised alerts. Java 17 · Spring Boot · MySQL · React · Docker. Collaborative synthetic-data prototype with Harish S S; not field-validated.
 
 [Decision logic and architecture](https://github.com/dayanand-p-c/skeW_IIDS) &nbsp;·&nbsp; [Risk engine source](https://github.com/dayanand-p-c/skeW_IIDS/tree/main/backend/src/main/java/com/dis/engine)
 
@@ -100,23 +94,13 @@ The prototype uses Java 17, Spring Boot, MySQL, React and Docker. It is rule-bas
 <tr><td><strong>Supply Chain &amp; Operations</strong></td><td>Inventory management · ERP concepts · KPI analysis · Freight economics · SLA diagnostics</td></tr>
 </table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
-  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
-</picture>
-
 ## Experience & Leadership
 
 **Titan Company Ltd. — Manufacturing Intern** · Hosur  
-Exposure to watch manufacturing, production planning, quality checks, tooling, surface finishing and assembly in the Ebauche department.
+Ebauche department: watch manufacturing, production planning, quality, tooling, finishing and assembly.
 
 **TEDxBITSathy** · Board Member  
 **MESA-BITSATHY** · Vice President, Mechanical Engineering Students Association
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
-  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
-</picture>
 
 ## Achievements
 
@@ -124,14 +108,9 @@ Exposure to watch manufacturing, production planning, quality checks, tooling, s
 
 *Digital Integration of Manufacturing and Supply Chain Networks through Cloud-Based ERP Systems: A Comprehensive Review* (Paper M343).
 
-The review examines cloud-based ERP integration, continuous planning, AI/ML demand sensing and the organisational barriers to adoption. First and corresponding author, with Anandha Moorthy A, Harish S S and Anguratchahan G. Conference review paper; no public publication link.
+First and corresponding author. Examined ERP integration, continuous planning, AI/ML demand sensing and adoption barriers. Co-authors: Anandha Moorthy A, Harish S S and Anguratchahan G. Conference review; no public publication link.
 
 Additional research: semantic interoperability across ERP, WMS and TMS systems (March 2026).
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
-  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
-</picture>
 
 ## Certifications
 
@@ -174,11 +153,6 @@ Indian Institute of Technology, Kharagpur · November 2025
 
 [LinkedIn credentials](https://www.linkedin.com/in/dayanand-p-c2508/details/certifications/)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
-  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
-</picture>
-
 ## Education
 
 **Bannari Amman Institute of Technology**  
@@ -189,12 +163,12 @@ B.E. Mechanical Engineering · 2024–2028 · CGPA: 9.11
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/name-brush-white.svg">
-    <img src="assets/name-brush-navy.svg" alt="Dayanand P C — brush-lettered name" width="250">
+    <img src="assets/name-brush-navy.svg" alt="Dayanand P C — brush-lettered name" width="280">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://open.spotify.com/track/6Ec5LeRzkisa5KJtwLfOoW"><img src="assets/currently-listening-vinyl-final.svg" width="520" alt="Currently listening to: Am I Dreaming — Metro Boomin, A$AP Rocky and Roisee."></a>
+  <a href="https://open.spotify.com/track/6Ec5LeRzkisa5KJtwLfOoW"><img src="assets/on-loop-vinyl.svg" width="520" alt="On loop: Am I Dreaming — Metro Boomin, A$AP Rocky and Roisee."></a>
 </p>
 
 <picture>
