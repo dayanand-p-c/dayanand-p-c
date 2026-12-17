@@ -164,7 +164,10 @@ B.E. Mechanical Engineering · 2024–2028 · CGPA: 9.11
 ---
 
 <p align="center">
-  Dayanand P C &nbsp;&middot;&nbsp; <a href="https://linkedin.com/in/dayanand-p-c2508">LinkedIn</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-brush-white.svg">
+    <img src="assets/name-brush-navy.svg" alt="Dayanand P C — brush-lettered name" width="250">
+  </picture>
 </p>
 
 <p align="center">
