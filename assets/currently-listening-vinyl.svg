@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="190" viewBox="0 0 780 190" role="img" aria-labelledby="title desc">
+<title id="title">Currently listening to Am I Dreaming</title>
+<desc id="desc">An illustrated rotating vinyl record beside the song title and artists Metro Boomin, A$AP Rocky and Roisee. This is a manually selected track.</desc>
+<defs>
+<linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#142c50"/><stop offset=".55" stop-color="#0b1425"/><stop offset="1" stop-color="#08101d"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#6e94cb"/><stop offset=".53" stop-color="#344865"/><stop offset="1" stop-color="#ff781f"/></linearGradient>
+<radialGradient id="vinyl"><stop stop-color="#293347"/><stop offset=".50" stop-color="#111722"/><stop offset=".87" stop-color="#1b2433"/><stop offset="1" stop-color="#080c13"/></radialGradient>
+<linearGradient id="recordGlint" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#b9d4fa" stop-opacity="0"/><stop offset=".5" stop-color="#b9d4fa" stop-opacity=".22"/><stop offset="1" stop-color="#b9d4fa" stop-opacity="0"/></linearGradient>
+<clipPath id="discClip"><circle r="76"/></clipPath>
+<clipPath id="labelClip"><circle r="30"/></clipPath>
+<g id="record">
+<circle r="76" fill="url(#vinyl)" stroke="#7486a2" stroke-width="1.2"/>
+<circle r="39.0" fill="none" stroke="#46546b" stroke-width="0.75" opacity=".8"/><circle r="42.1" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="45.2" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="48.3" fill="none" stroke="#46546b" stroke-width="0.75" opacity=".8"/><circle r="51.4" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="54.5" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="57.6" fill="none" stroke="#46546b" stroke-width="0.75" opacity=".8"/><circle r="60.7" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="63.8" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="66.9" fill="none" stroke="#46546b" stroke-width="0.75" opacity=".8"/><circle r="70.0" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/><circle r="73.1" fill="none" stroke="#2a3547" stroke-width="0.5" opacity=".8"/>
+<g clip-path="url(#discClip)"><path d="M-88 -61L-40 -88L88 61L40 88Z" fill="url(#recordGlint)"/></g>
+<circle r="31" fill="#0b172c" stroke="#d0d9e9" stroke-width=".8"/>
+<g clip-path="url(#labelClip)">
+<path d="M-33 -33H33V33Z" fill="#274e86"/>
+<path d="M-35 10L35 -22V-13L-35 19Z" fill="#ff781f"/>
+<path d="M-35 23L35 -9V-7L-35 25Z" fill="#fbb078"/>
+<path d="M-24 -17H-8M8 17H24" stroke="#c8d8ef" stroke-width="1"/>
+</g>
+<circle r="4" fill="#080e19" stroke="#b9c8dd" stroke-width=".8"/>
+<circle r="73" fill="none" stroke="#3f4e63" stroke-width=".6"/>
+</g>
+</defs>
+<style>
+.recordStatic{display:none;}
+@media (prefers-reduced-motion:reduce){.recordMotion{display:none;}.recordStatic{display:inline;}}
+</style>
+<rect x="2" y="2" width="776" height="186" rx="17" fill="url(#card)" stroke="url(#edge)" stroke-width="1.4"/>
+<circle cx="102" cy="95" r="81" fill="#060b13" stroke="#425673" stroke-width=".8"/>
+<g class="recordMotion" transform="translate(102 95)"><g><use xlink:href="#record"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></g></g>
+<g class="recordStatic" transform="translate(102 95)"><use xlink:href="#record"/></g>
+<path d="M207 34V156" stroke="#59769a" stroke-opacity=".54"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<circle cx="236" cy="42" r="3.6" fill="#ff781f"/>
+<text x="250" y="47" font-size="13" font-weight="700" letter-spacing="2.7" fill="#a8bad1">CURRENTLY LISTENING TO</text>
+<text x="232" y="92" font-size="35" font-weight="700" letter-spacing=".7" fill="#f4f7fb">AM I DREAMING</text>
+<text x="234" y="121" font-size="21" fill="#c0cde0">Metro Boomin · A$AP Rocky · Roisee</text>
+<text x="234" y="151" font-size="15" letter-spacing=".8" fill="#839ab9">ACROSS THE SPIDER-VERSE · 2023</text>
+</g>
+<path d="M734 39H746V51M746 39L730 55" stroke="#ff9e5b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
