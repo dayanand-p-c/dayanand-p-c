@@ -27,7 +27,7 @@ I study mechanical engineering, with a focus on supply chain and operations anal
 
 **SLA diagnostics · Tableau · July 2026**
 
-<a href="https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise"><img src="assets/projects/sla-overview-motion-v2.svg" alt="Scheduled and actual delivery days, First Class lateness and the Second Class margin estimate" width="100%"></a>
+<a href="https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise"><img src="assets/projects/sla-overview-motion-final.svg" alt="Scheduled and actual delivery days, First Class lateness and the Second Class margin estimate" width="100%"></a>
 
 Why did the fastest shipping tier have the poorest on-time performance? The analysis of 180,519 DataCo order-line records points to a mismatch between the promised and observed delivery windows. First Class was 100% late among eligible records; the separate Second Class margin comparison produced an estimated $26,955 impact.
 
@@ -41,7 +41,7 @@ The financial figure is an observational estimate, not an audited loss. The next
 
 **Data integrity · Freight economics · MySQL / Python · September 2026**
 
-<a href="https://github.com/dayanand-p-c/Global-health-shipment-analysis"><img src="assets/projects/freight-overview-motion-v2.svg" alt="10,324 records, RDC 2.53 dollars per kilogram versus Direct Drop 4.55, and source-field completeness" width="100%"></a>
+<a href="https://github.com/dayanand-p-c/Global-health-shipment-analysis"><img src="assets/projects/freight-overview-motion-final.svg" alt="10,324 records, RDC 2.53 dollars per kilogram versus Direct Drop 4.55, and source-field completeness" width="100%"></a>
 
 A freight comparison reversed direction when I replaced the unweighted mean of individual cost-per-kg ratios with total cost divided by total weight. RDC fulfilment showed a blended cost of **$2.53/kg** versus **$4.55/kg** for Direct Drop; all 5,404 RDC records also carried a structured PO-date placeholder.
 
@@ -168,7 +168,7 @@ B.E. Mechanical Engineering · 2024–2028 · CGPA: 9.11
 </p>
 
 <p align="center">
-  <a href="https://music.apple.com/us/song/1691210316"><img src="assets/currently-listening-vinyl.svg" width="520" alt="Currently listening to: Am I Dreaming — Metro Boomin, A$AP Rocky and Roisee."></a>
+  <a href="https://open.spotify.com/track/6Ec5LeRzkisa5KJtwLfOoW"><img src="assets/currently-listening-vinyl-final.svg" width="520" alt="Currently listening to: Am I Dreaming — Metro Boomin, A$AP Rocky and Roisee."></a>
 </p>
 
 <picture>
