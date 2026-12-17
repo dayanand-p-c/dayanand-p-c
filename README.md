@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="#ongoing-work">Ongoing</a> &nbsp;&middot;&nbsp;
   <a href="#selected-work">Work</a> &nbsp;&middot;&nbsp;
   <a href="#toolkit">Toolkit</a> &nbsp;&middot;&nbsp;
   <a href="#experience--leadership">Experience</a> &nbsp;&middot;&nbsp;
@@ -15,6 +16,28 @@
 I study mechanical engineering, with a focus on supply chain and operations analytics. My work explores delivery performance, freight economics, inventory risk and the quality of the data behind operational decisions. I am working towards strategy consulting with an operations focus.
 
 **Working method:** Audit the data → Diagnose the mechanism → Decide what the evidence supports.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
+</picture>
+
+<!-- ongoing-work:start -->
+## Ongoing Work
+
+### VANTA — Corporate Performance & Competitive Intelligence
+
+**In development** · FMCG · V1
+
+A corporate intelligence platform designed to investigate and compare business performance through evidence-backed strategic diagnostics.  
+V1 focuses on FMCG peer benchmarking, profitability decomposition and source-level financial traceability.
+
+| Current phase | V1 scope | Repository |
+|---|---|---|
+| Blueprint & planning | FMCG · V1 | Not published yet |
+
+<sub>Repository activity will be displayed once a public repository is selected.</sub>
+<!-- ongoing-work:end -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
