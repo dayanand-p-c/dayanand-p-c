@@ -17,8 +17,8 @@ I study mechanical engineering, with a focus on supply chain and operations anal
 **Working method:** Audit the data → Diagnose the mechanism → Decide what the evidence supports.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-twinkle-dark.svg">
-  <img src="assets/divider-mesh-twinkle-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
 </picture>
 
 ## Selected Work
@@ -27,7 +27,7 @@ I study mechanical engineering, with a focus on supply chain and operations anal
 
 **SLA diagnostics · Tableau · July 2026**
 
-<a href="https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise"><img src="assets/projects/sla-overview-motion-final.svg" alt="Scheduled and actual delivery days, First Class lateness and the Second Class margin estimate" width="100%"></a>
+<a href="https://github.com/dayanand-p-c/SCM-Analytics_1Day-Promise"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/sla-overview-gradient.svg"><img src="assets/projects/sla-overview-motion-reveal.svg" alt="Scheduled and actual delivery days, First Class lateness and the Second Class margin estimate" width="100%"></picture></a>
 
 Why did the fastest shipping tier have the poorest on-time performance? The analysis of 180,519 DataCo order-line records points to a mismatch between the promised and observed delivery windows. First Class was 100% late among eligible records; the separate Second Class margin comparison produced an estimated $26,955 impact.
 
@@ -41,7 +41,7 @@ The financial figure is an observational estimate, not an audited loss. The next
 
 **Data integrity · Freight economics · MySQL / Python · September 2026**
 
-<a href="https://github.com/dayanand-p-c/Global-health-shipment-analysis"><img src="assets/projects/freight-overview-motion-final.svg" alt="10,324 records, RDC 2.53 dollars per kilogram versus Direct Drop 4.55, and source-field completeness" width="100%"></a>
+<a href="https://github.com/dayanand-p-c/Global-health-shipment-analysis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/freight-overview-gradient.svg"><img src="assets/projects/freight-overview-motion-reveal.svg" alt="10,324 records, RDC 2.53 dollars per kilogram versus Direct Drop 4.55, and source-field completeness" width="100%"></picture></a>
 
 A freight comparison reversed direction when I replaced the unweighted mean of individual cost-per-kg ratios with total cost divided by total weight. RDC fulfilment showed a blended cost of **$2.53/kg** versus **$4.55/kg** for Direct Drop; all 5,404 RDC records also carried a structured PO-date placeholder.
 
@@ -64,8 +64,8 @@ The prototype uses Java 17, Spring Boot, MySQL, React and Docker. It is rule-bas
 [Decision logic and architecture](https://github.com/dayanand-p-c/skeW_IIDS) &nbsp;·&nbsp; [Risk engine source](https://github.com/dayanand-p-c/skeW_IIDS/tree/main/backend/src/main/java/com/dis/engine)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-twinkle-dark.svg">
-  <img src="assets/divider-mesh-twinkle-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
 </picture>
 
 ## Toolkit
@@ -78,8 +78,8 @@ The prototype uses Java 17, Spring Boot, MySQL, React and Docker. It is rule-bas
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-twinkle-dark.svg">
-  <img src="assets/divider-mesh-twinkle-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
 </picture>
 
 ## Experience & Leadership
@@ -91,8 +91,8 @@ Exposure to watch manufacturing, production planning, quality checks, tooling, s
 **MESA-BITSATHY** · Vice President, Mechanical Engineering Students Association
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-twinkle-dark.svg">
-  <img src="assets/divider-mesh-twinkle-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
 </picture>
 
 ## Achievements
@@ -106,8 +106,8 @@ The review examines cloud-based ERP integration, continuous planning, AI/ML dema
 Additional research: semantic interoperability across ERP, WMS and TMS systems (March 2026).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-twinkle-dark.svg">
-  <img src="assets/divider-mesh-twinkle-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
 </picture>
 
 ## Certifications
@@ -152,8 +152,8 @@ Indian Institute of Technology, Kharagpur · November 2025
 [LinkedIn credentials](https://www.linkedin.com/in/dayanand-p-c2508/details/certifications/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-twinkle-dark.svg">
-  <img src="assets/divider-mesh-twinkle-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-mesh-clear-dark.svg">
+  <img src="assets/divider-mesh-clear-light.svg" alt="" width="100%">
 </picture>
 
 ## Education
