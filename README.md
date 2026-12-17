@@ -32,11 +32,9 @@ I study mechanical engineering, with a focus on supply chain and operations anal
 A corporate intelligence platform designed to investigate and compare business performance through evidence-backed strategic diagnostics.  
 V1 focuses on FMCG peer benchmarking, profitability decomposition and source-level financial traceability.
 
-| Current phase | V1 scope | Repository |
-|---|---|---|
-| Blueprint & planning | FMCG · V1 | Not published yet |
+![Active project milestone and repository activity HUD](assets/ongoing-work.svg)
 
-<sub>Repository activity will be displayed once a public repository is selected.</sub>
+<sub>Milestones are manually verified; repository metrics pending publication.</sub>
 <!-- ongoing-work:end -->
 
 <picture>
